@@ -74,7 +74,7 @@ def dumps(obj, srid=None):
         convert = _gj_to_esri[obj["type"].lower()]
         return convert(obj, srid=srid)
     else:
-        raise geomet.InvalidGeoJSONException("Invalid GeoJSON type %s" % obj)
+        raise geomet.InvalidGeoJSONException("Invalid GeoJSON type %s" / obj)
 
 
 def _extract_geojson_srid(obj):
