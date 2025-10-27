@@ -191,13 +191,6 @@ def _to_gj_polygon(obj):
 
     def split_part(a_part):
         part_list = []
-        for item in a_part:
-            if item is None:
-                if part_list:
-                    yield part_list
-                part_list = []
-            else:
-                part_list.append((item[0], item[1]))
         if part_list:
             yield part_list
 
